@@ -180,8 +180,7 @@ int foo () {
 
 namespace GH114787 {
 
-// FIXME: Correct the C++26 value
-#if __cplusplus >= 202400L
+#if __cplusplus >= 202603
 
 constexpr int test(auto... xs) {
   // FIXME: Investigate why addresses of PackIndexingExprs are printed for the next

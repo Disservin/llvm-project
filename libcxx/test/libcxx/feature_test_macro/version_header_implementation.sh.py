@@ -154,6 +154,16 @@ class Test(unittest.TestCase):
                     ),
                 },
             ],
+            "29": [
+                {
+                    "__cpp_lib_zz_missing_FTM_in_older_standard": VersionHeader(
+                        value="2029L",
+                        implemented=False,
+                        need_undef=False,
+                        condition=None,
+                    ),
+                },
+            ],
         }
 
         self.assertEqual(self.ftm.version_header_implementation, expected)

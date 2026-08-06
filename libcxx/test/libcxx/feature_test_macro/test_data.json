@@ -49,7 +49,9 @@
         ]
       }
     },
-    "headers": ["algorithm"]
+    "headers": [
+      "algorithm"
+    ]
   },
   {
     "name": "__cpp_lib_format",
@@ -139,12 +141,14 @@
       "c++17": {
         "201611": [
           {
-           "implemented": false
+            "implemented": false
           }
         ]
       }
     },
-    "headers": ["charconv"]
+    "headers": [
+      "charconv"
+    ]
   },
   {
     "name": "__cpp_lib_variant",
@@ -186,7 +190,8 @@
       "c++17": {
         "2017": [
           {
-            "title": "Some FTM missing a paper in an older Standard mode, which should result in the FTM never being defined.",
+            "title":
+                "Some FTM missing a paper in an older Standard mode, which should result in the FTM never being defined.",
             "implemented": false
           }
         ]
@@ -201,6 +206,14 @@
       },
       "c++26": {
         "2026": [
+          {
+            "title": "",
+            "implemented": true
+          }
+        ]
+      },
+      "c++29": {
+        "2029": [
           {
             "title": "",
             "implemented": true
